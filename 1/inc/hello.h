@@ -1,3 +1,3 @@
 #pragma once
 
-#define HELLO   "Hello World!"
+#define HELLO   "Hello World!\n"

@@ -2,6 +2,10 @@ cmake_minimum_required(VERSION 3.17)
 
 project(cmake-example1)
 
+set(TARGET_NAME hello)
+
+add_subdirectory(calc)
+
 set(INC_DIRS
     inc
 )
@@ -10,6 +14,11 @@ set(C_SRCS
     main.c
 )
 
-add_executable(hello ${C_SRCS})
-include_directories(${INC_DIRS})
+set(LINKED_LIBS
+    calc
+)
+
+add_executable(${TARGET_NAME} ${C_SRCS})
+target_include_directories(${TARGET_NAME} PUBLIC ${INC_DIRS})
+target_link_libraries(${TARGET_NAME} PRIVATE ${LINKED_LIBS})
 
