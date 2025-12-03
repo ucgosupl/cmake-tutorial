@@ -10,3 +10,7 @@ set(C_SRCS
 
 add_library(${LIB_NAME} ${C_SRCS})
 target_include_directories(${LIB_NAME} PUBLIC ${INC_DIRS})
+target_compile_options(${LIB_NAME} PUBLIC 
+    -Wall
+    -Werror
+)

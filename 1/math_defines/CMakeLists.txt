@@ -6,3 +6,6 @@ set(INC_DIRS
 
 add_library(${LIB_NAME} INTERFACE)
 target_include_directories(${LIB_NAME} INTERFACE ${INC_DIRS})
+target_compile_options(${LIB_NAME} INTERFACE 
+    -Werror
+)
