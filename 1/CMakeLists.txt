@@ -5,6 +5,7 @@ project(cmake-example1)
 set(TARGET_NAME hello)
 
 add_subdirectory(calc)
+add_subdirectory(math_defines)
 
 set(INC_DIRS
     inc
@@ -16,6 +17,7 @@ set(C_SRCS
 
 set(LINKED_LIBS
     calc
+    math_defines
 )
 
 add_executable(${TARGET_NAME} ${C_SRCS})
