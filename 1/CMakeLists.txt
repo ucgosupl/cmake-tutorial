@@ -5,6 +5,7 @@ project(cmake-example1 VERSION 1.0.5 LANGUAGES C)
 set(TARGET_NAME hello)
 
 set(CMAKE_C_STANDARD 11)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 add_subdirectory(calc)
 add_subdirectory(math_defines)
